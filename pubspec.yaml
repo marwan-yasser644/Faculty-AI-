@@ -20,9 +20,17 @@ dev_dependencies:
   flutter_test:
     sdk: flutter
   flutter_lints: ^3.0.0
+  flutter_launcher_icons: ^0.14.1
 
 flutter:
   uses-material-design: true
   assets:
     - assets/images/ksu_logo.png
     - assets/images/ai_logo.png
+
+flutter_launcher_icons:
+  android: true
+  ios: false
+  image_path: "assets/images/ai_logo.png"
+  adaptive_icon_background: "#0D1B4B"
+  adaptive_icon_foreground: "assets/images/ai_logo.png"
