@@ -1,0 +1,27 @@
+name: ksu_smart_attendance
+description: KSU Smart Attendance - Faculty of Artificial Intelligence
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.2.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+
+  google_fonts: ^6.2.1
+  mobile_scanner: ^5.2.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/ksu_logo.png
+    - assets/images/ai_logo.png
