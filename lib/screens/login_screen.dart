@@ -259,7 +259,7 @@ class _Logo extends StatelessWidget {
         width: 52, height: 52,
         padding: const EdgeInsets.all(6),
         decoration: BoxDecoration(
-          color: Colors.white15,
+          color: Colors.white,
           borderRadius: BorderRadius.circular(12),
           border: Border.all(color: Colors.white24, width: 1.5),
         ),
