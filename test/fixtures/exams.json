@@ -1,0 +1,24 @@
+{
+ "exams": [
+  {
+   "attendance": null,
+   "committee": "لجنة 1",
+   "course_code": "AI101",
+   "course_id": "1",
+   "course_name": "Introduction to AI",
+   "course_name_ar": "مقدمة في الذكاء الاصطناعي",
+   "denied_reason": null,
+   "duration_minutes": 60,
+   "end_time": "2026-12-28T09:51:00+02:00",
+   "entry_denied": false,
+   "id": "1",
+   "instructions": "أحضر بطاقة الكلية.",
+   "is_past": false,
+   "room": "AI - Hall 1",
+   "seat_number": 1,
+   "start_time": "2026-12-28T08:51:00+02:00",
+   "type": "midterm"
+  }
+ ],
+ "server_time": "2026-12-23T09:12:20+02:00"
+}

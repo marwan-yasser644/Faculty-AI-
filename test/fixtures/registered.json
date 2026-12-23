@@ -1,0 +1,28 @@
+{
+ "courses": [
+  {
+   "capacity": 60,
+   "code": "AI101",
+   "credit_hours": 3,
+   "description": "Basic ideas and history of AI.",
+   "id": "1",
+   "name_ar": "مقدمة في الذكاء الاصطناعي",
+   "name_en": "Introduction to AI",
+   "professor_name": "Dr. Salma Adel",
+   "registered_count": 5,
+   "semester": "Fall 2026"
+  },
+  {
+   "capacity": 2,
+   "code": "CS101",
+   "credit_hours": 4,
+   "description": "Programming with Python.",
+   "id": "2",
+   "name_ar": "برمجة 1",
+   "name_en": "Programming 1",
+   "professor_name": "Dr. Salma Adel",
+   "registered_count": 2,
+   "semester": "Fall 2026"
+  }
+ ]
+}

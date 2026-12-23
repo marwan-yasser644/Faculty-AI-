@@ -1,10 +1,10 @@
-name: ksu_smart_attendance
-description: KSU Smart Attendance - Faculty of Artificial Intelligence
+name: ai_faculty_app
+description: "AI Faculty - Kafrelsheikh University Faculty of Artificial Intelligence student app"
 publish_to: 'none'
 version: 1.0.0+1
 
 environment:
-  sdk: '>=3.2.0 <4.0.0'
+  sdk: ^3.12.0
 
 dependencies:
   flutter:
@@ -12,25 +12,63 @@ dependencies:
   flutter_localizations:
     sdk: flutter
 
-  google_fonts: ^6.2.1
-  mobile_scanner: ^5.2.3
-  http: ^1.2.2
+  # State management
+  flutter_riverpod: ^2.6.1
+
+  # Routing and links
+  go_router: ^14.2.0
+  app_links: ^7.2.2
+
+  # Networking
+  dio: ^5.5.0
+
+  # Storage
+  flutter_secure_storage: ^11.2.0
+  shared_preferences: ^2.2.3
+
+  # Push (optional) and local notifications
+  firebase_core: ^5.3.0
+  firebase_messaging: ^17.2.0
+  flutter_local_notifications: ^20.0.0
+  timezone: ^0.10.1
+
+  # QR / Camera / Location (attendance)
+  mobile_scanner: ^7.5.1
+  geolocator: ^14.2.0
+  permission_handler: ^12.0.1
+
+  # Files (student requests)
+  file_picker: ^13.6.3
+  open_filex: ^5.0.0
+  path_provider: ^2.1.4
+
+  # Utilities
+  intl: ^0.20.0
 
 dev_dependencies:
   flutter_test:
     sdk: flutter
-  flutter_lints: ^3.0.0
-  flutter_launcher_icons: ^0.14.1
+  flutter_lints: ^6.0.0
 
 flutter:
   uses-material-design: true
+  generate: true
   assets:
-    - assets/images/ksu_logo.png
-    - assets/images/ai_logo.png
-
-flutter_launcher_icons:
-  android: true
-  ios: false
-  image_path: "assets/images/ai_logo.png"
-  adaptive_icon_background: "#0D1B4B"
-  adaptive_icon_foreground: "assets/images/ai_logo.png"
+    - assets/logos/
+    - assets/fonts/OFL.txt
+    - assets/fonts/Inter-OFL.txt
+  fonts:
+    - family: Inter
+      fonts:
+        - asset: assets/fonts/Inter-Regular.ttf
+        - asset: assets/fonts/Inter-SemiBold.ttf
+          weight: 600
+        - asset: assets/fonts/Inter-Bold.ttf
+          weight: 700
+    - family: Cairo
+      fonts:
+        - asset: assets/fonts/Cairo-Regular.ttf
+        - asset: assets/fonts/Cairo-SemiBold.ttf
+          weight: 600
+        - asset: assets/fonts/Cairo-Bold.ttf
+          weight: 700

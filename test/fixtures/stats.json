@@ -1,0 +1,12 @@
+{
+ "overall_percentage": 100.0,
+ "per_course": [
+  {
+   "absent_count": 0,
+   "course_name": "Introduction to AI",
+   "excused_count": 0,
+   "percentage": 100.0,
+   "present_count": 4
+  }
+ ]
+}

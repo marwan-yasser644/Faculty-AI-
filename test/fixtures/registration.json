@@ -1,0 +1,111 @@
+{
+ "advisor_name": "Dr. Salma Adel",
+ "approval_required": false,
+ "guide": "1. تأكد أن التسجيل مفتوح.\n2. اختر المواد المتاحة لك.\n3. اختر مجموعة المحاضرة ومجموعة السكشن أو المعمل.\n4. راجع عدد الساعات ثم أرسل الطلب.\n5. تابع حالة الطلب من نفس الشاشة.",
+ "hours": {
+  "active": 7,
+  "is_below_min": true,
+  "max": 21,
+  "min": 12,
+  "pending": 0,
+  "total": 7
+ },
+ "period": {
+  "can_drop": true,
+  "closes_at": "2026-12-30T08:51:00+02:00",
+  "drop_deadline": "2027-01-06T08:51:00+02:00",
+  "message": "التسجيل مفتوح حتى 2026-12-30 08:51.",
+  "opens_at": "2026-12-22T08:51:00+02:00",
+  "state": "open"
+ },
+ "requests": [
+  {
+   "course_code": "AI101",
+   "course_id": "1",
+   "course_name": "Introduction to AI",
+   "course_name_ar": "مقدمة في الذكاء الاصطناعي",
+   "credit_hours": 3,
+   "groups": [
+    {
+     "capacity": 0,
+     "conflicts_with": null,
+     "free_seats": null,
+     "id": "1",
+     "instructor_name": "Dr. Salma Adel",
+     "is_full": false,
+     "is_mine": true,
+     "name": "Lecture A",
+     "registered_count": 5,
+     "times": [
+      {
+       "day_of_week": "Sunday",
+       "end_time": "12:00",
+       "room": "AI - Hall 1",
+       "start_time": "10:00"
+      }
+     ],
+     "type": "lecture"
+    },
+    {
+     "capacity": 25,
+     "conflicts_with": null,
+     "free_seats": 23,
+     "id": "2",
+     "instructor_name": "Eng. Karim Samir",
+     "is_full": false,
+     "is_mine": true,
+     "name": "Section 1",
+     "registered_count": 2,
+     "times": [
+      {
+       "day_of_week": "Monday",
+       "end_time": "11:00",
+       "room": "AI - Lab 2",
+       "start_time": "09:00"
+      }
+     ],
+     "type": "section"
+    }
+   ],
+   "missing_group_types": [],
+   "reason": null,
+   "requested_at": "2026-11-19T08:51:02+02:00",
+   "status": "active"
+  },
+  {
+   "course_code": "CS101",
+   "course_id": "2",
+   "course_name": "Programming 1",
+   "course_name_ar": "برمجة 1",
+   "credit_hours": 4,
+   "groups": [
+    {
+     "capacity": 0,
+     "conflicts_with": null,
+     "free_seats": null,
+     "id": "4",
+     "instructor_name": "Dr. Salma Adel",
+     "is_full": false,
+     "is_mine": true,
+     "name": "Lecture A",
+     "registered_count": 2,
+     "times": [
+      {
+       "day_of_week": "Wednesday",
+       "end_time": "12:00",
+       "room": "AI - Hall 1",
+       "start_time": "10:00"
+      }
+     ],
+     "type": "lecture"
+    }
+   ],
+   "missing_group_types": [],
+   "reason": null,
+   "requested_at": "2026-11-19T08:51:02+02:00",
+   "status": "active"
+  }
+ ],
+ "term_name": "This term (sample)",
+ "waitlist": []
+}

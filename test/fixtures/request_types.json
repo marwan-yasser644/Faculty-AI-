@@ -1,0 +1,38 @@
+{
+ "max_file_mb": 5, "max_total_mb": 25,
+ "max_files": 5,
+ "types": [
+  {
+   "attachments": "صورة بطاقة الرقم القومي",
+   "id": "1",
+   "instructions": "اكتب الجهة المقدم إليها الشهادة.",
+   "min_files": 1,
+   "name": "شهادة قيد",
+   "needs_dates": false
+  },
+  {
+   "attachments": "",
+   "id": "2",
+   "instructions": "اكتب البيان الخطأ والصحيح.",
+   "min_files": 0,
+   "name": "تصحيح بيانات",
+   "needs_dates": false
+  },
+  {
+   "attachments": "",
+   "id": "3",
+   "instructions": "اكتب المادة والمجموعة المطلوبة والسبب.",
+   "min_files": 0,
+   "name": "تغيير مجموعة",
+   "needs_dates": false
+  },
+  {
+   "attachments": "التقرير الطبي",
+   "id": "4",
+   "instructions": "اختر أيام الغياب وأرفق التقرير.",
+   "min_files": 1,
+   "name": "عذر طبي",
+   "needs_dates": true
+  }
+ ]
+}

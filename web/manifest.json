@@ -1,6 +1,6 @@
 {
-    "name": "ksu_smart_attendance",
-    "short_name": "ksu_smart_attendance",
+    "name": "ai_faculty_app",
+    "short_name": "ai_faculty_app",
     "start_url": ".",
     "display": "standalone",
     "background_color": "#0175C2",

@@ -1,42 +1,29 @@
 import 'package:flutter/material.dart';
-import 'package:flutter/services.dart';
-import 'package:flutter_localizations/flutter_localizations.dart';
-import 'screens/splash_screen.dart';
-import 'theme/app_colors.dart';
+import 'package:flutter_riverpod/flutter_riverpod.dart';
 
-void main() {
+import 'app.dart';
+import 'core/config/app_config.dart';
+import 'core/di/providers.dart';
+import 'core/storage/local_store.dart';
+import 'features/notifications/presentation/push_setup.dart';
+
+Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
-  SystemChrome.setPreferredOrientations([DeviceOrientation.portraitUp]);
-  SystemChrome.setSystemUIOverlayStyle(const SystemUiOverlayStyle(
-    statusBarColor: Colors.transparent,
-    statusBarIconBrightness: Brightness.light,
-  ));
-  runApp(const KSUApp());
-}
-
-class KSUApp extends StatelessWidget {
-  const KSUApp({super.key});
-
-  @override
-  Widget build(BuildContext context) {
-    return MaterialApp(
-      title: 'نظام الحضور الذكي',
-      debugShowCheckedModeBanner: false,
-      locale: const Locale('ar', 'SA'),
-      supportedLocales: const [Locale('ar', 'SA'), Locale('en', 'US')],
-      localizationsDelegates: const [
-        GlobalMaterialLocalizations.delegate,
-        GlobalWidgetsLocalizations.delegate,
-        GlobalCupertinoLocalizations.delegate,
-      ],
-      theme: ThemeData(
-        scaffoldBackgroundColor: AppColors.appBg,
-        colorScheme: ColorScheme.fromSeed(seedColor: AppColors.navy),
-        useMaterial3: true,
-        splashFactory: NoSplash.splashFactory,
-        highlightColor: Colors.transparent,
-      ),
-      home: const SplashScreen(),
-    );
+  if (AppConfig.apiBaseUrl == null) {
+    runApp(const MissingAddressApp());
+    return;
   }
+
+  final store = await LocalStore.open();
+  final firebase = startFirebase(); // Not awaited: it must not delay the start.
+
+  runApp(
+    ProviderScope(
+      overrides: [
+        localStoreProvider.overrideWithValue(store),
+        firebaseReadyProvider.overrideWith((ref) => firebase),
+      ],
+      child: const CollegeApp(),
+    ),
+  );
 }

@@ -1,0 +1,769 @@
+{
+  "@@locale": "ar",
+  "facultyName": "كلية الذكاء الاصطناعي",
+  "universityName": "جامعة كفر الشيخ",
+  "home": "الرئيسية",
+  "schedule": "الجدول",
+  "scan": "الحضور",
+  "courses": "المقررات",
+  "more": "المزيد",
+  "retry": "حاول مرة أخرى",
+  "cancel": "إلغاء",
+  "done": "تم",
+  "today": "اليوم",
+  "tomorrow": "غدًا",
+  "newLabel": "جديد",
+  "listSeparator": "،",
+  "timeRange": "{from} – {to}",
+  "@timeRange": {
+    "placeholders": {
+      "from": {
+        "type": "String"
+      },
+      "to": {
+        "type": "String"
+      }
+    }
+  },
+  "dateAtTime": "{day}، {time}",
+  "@dateAtTime": {
+    "placeholders": {
+      "day": {
+        "type": "String"
+      },
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "percentValue": "{value}%",
+  "@percentValue": {
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "levelNumber": "المستوى {number}",
+  "@levelNumber": {
+    "placeholders": {
+      "number": {
+        "type": "String"
+      }
+    }
+  },
+  "inDays": "{count, plural, =1{يوم واحد} =2{يومين} few{{count} أيام} many{{count} يومًا} other{{count} يوم}}",
+  "@inDays": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "inHoursMinutes": "{hours} س {minutes} د",
+  "@inHoursMinutes": {
+    "placeholders": {
+      "hours": {
+        "type": "int"
+      },
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "inMinutes": "{count, plural, =1{دقيقة واحدة} =2{دقيقتين} few{{count} دقائق} many{{count} دقيقة} other{{count} دقيقة}}",
+  "@inMinutes": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "errorOffline": "لا يوجد اتصال بالخادم. تأكد من الإنترنت ثم حاول مرة أخرى.",
+  "errorSession": "انتهت جلستك. سجّل الدخول مرة أخرى.",
+  "errorServer": "حدثت مشكلة في الخادم. حاول مرة أخرى بعد قليل.",
+  "errorTitle": "تعذّر تحميل البيانات",
+  "offlineTitle": "لا يوجد اتصال",
+  "savedCopy": "بيانات محفوظة، آخر تحديث: {time}",
+  "@savedCopy": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "missingAddress": "هذه النسخة لا تحتوي على عنوان الخادم. تواصل مع الكلية للحصول على نسخة صحيحة.",
+  "loginTitle": "مرحبًا بعودتك",
+  "login": "دخول",
+  "logout": "تسجيل الخروج",
+  "logoutQuestion": "هل تريد تسجيل الخروج من التطبيق؟",
+  "studentCode": "كود الطالب",
+  "studentCodeRequired": "اكتب كود الطالب",
+  "password": "كلمة المرور",
+  "passwordRequired": "اكتب كلمة المرور",
+  "showPassword": "إظهار كلمة المرور",
+  "hidePassword": "إخفاء كلمة المرور",
+  "forgotPassword": "نسيت كلمة المرور؟",
+  "forgotPasswordHelp": "توجّه إلى شؤون الطلاب لإعادة تعيين كلمة المرور.",
+  "loginThenAttendance": "سجّل الدخول وسنسجّل حضورك مباشرة.",
+  "changePassword": "تغيير كلمة المرور",
+  "temporaryPassword": "كلمة مرورك الحالية مؤقتة. اختر كلمة مرور جديدة للمتابعة.",
+  "passwordRules": "استخدم 8 أحرف على الأقل. سيتم الخروج من أجهزتك الأخرى.",
+  "currentPassword": "كلمة المرور الحالية",
+  "newPassword": "كلمة المرور الجديدة",
+  "newPasswordAgain": "أعد كتابة كلمة المرور الجديدة",
+  "passwordTooShort": "كلمة المرور يجب أن تكون 8 أحرف على الأقل",
+  "passwordsDiffer": "كلمتا المرور غير متطابقتين",
+  "savePassword": "حفظ كلمة المرور",
+  "passwordChanged": "تم تغيير كلمة المرور",
+  "recordAttendance": "تسجيل الحضور",
+  "recordingAttendance": "جارٍ تسجيل حضورك…",
+  "pointAtCode": "وجّه الكاميرا إلى رمز QR المعروض في القاعة",
+  "notAttendanceCode": "هذا الرمز ليس رمز حضور. جرّب رمزًا آخر.",
+  "torch": "الكشاف",
+  "scanAgain": "مسح رمز آخر",
+  "cameraNeeded": "نحتاج إلى الكاميرا",
+  "cameraWhy": "نستخدم الكاميرا لقراءة رمز الحضور فقط.",
+  "cameraBlocked": "إذن الكاميرا مرفوض. فعّله من إعدادات الهاتف.",
+  "cameraFailed": "تعذّر تشغيل الكاميرا",
+  "allowCamera": "السماح بالكاميرا",
+  "openSettings": "فتح الإعدادات",
+  "turnOnLocation": "تشغيل الموقع",
+  "attendanceRecorded": "تم تسجيل حضورك",
+  "attendanceAlready": "حضورك مسجّل من قبل",
+  "attendanceAlreadyText": "لا تحتاج إلى فعل أي شيء.",
+  "attendanceClosed": "انتهى وقت تسجيل الحضور",
+  "attendanceClosedText": "إذا كنت حاضرًا فتحدّث مع أستاذ المقرر.",
+  "outsideCampus": "أنت خارج نطاق الكلية",
+  "outsideCampusText": "يجب أن تكون داخل الكلية لتسجيل الحضور.",
+  "locationNeeded": "نحتاج إلى موقعك",
+  "locationOff": "خدمة الموقع مغلقة. شغّلها ثم حاول مرة أخرى.",
+  "locationBlocked": "إذن الموقع مرفوض. فعّله من إعدادات الهاتف.",
+  "locationDenied": "اسمح بالموقع لتسجيل الحضور في هذه المحاضرة.",
+  "locationNotFound": "تعذّر تحديد موقعك. اقترب من نافذة ثم حاول مرة أخرى.",
+  "wrongCode": "رمز الحضور غير صحيح",
+  "wrongCodeText": "امسح الرمز المعروض الآن في القاعة.",
+  "attendanceNotSent": "لم يتم تسجيل الحضور",
+  "myAttendance": "سجل الحضور",
+  "summary": "الملخص",
+  "attendanceLog": "السجل",
+  "noAttendance": "لا يوجد حضور مسجّل بعد",
+  "noAttendanceText": "سيظهر هنا حضورك بعد أول محاضرة.",
+  "attendanceCounts": "حضور {present} · غياب {absent} · غياب بعذر {excused}",
+  "@attendanceCounts": {
+    "placeholders": {
+      "present": {
+        "type": "int"
+      },
+      "absent": {
+        "type": "int"
+      },
+      "excused": {
+        "type": "int"
+      }
+    }
+  },
+  "present": "حاضر",
+  "absent": "غائب",
+  "excused": "غياب بعذر",
+  "lecture": "محاضرة",
+  "section": "سكشن",
+  "lab": "معمل",
+  "typeAndGroup": "{type} · {group}",
+  "@typeAndGroup": {
+    "placeholders": {
+      "type": {
+        "type": "String"
+      },
+      "group": {
+        "type": "String"
+      }
+    }
+  },
+  "classCancelled": "ملغاة",
+  "classMoved": "موعد جديد",
+  "classMovedAway": "نُقلت",
+  "classRoomChanged": "قاعة جديدة",
+  "classWasAt": "كانت: {time}",
+  "@classWasAt": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "classNowAt": "الموعد الجديد: {time}",
+  "@classNowAt": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "classWasIn": "بدلًا من: {room}",
+  "@classWasIn": {
+    "placeholders": {
+      "room": {
+        "type": "String"
+      }
+    }
+  },
+  "reasonIs": "السبب: {reason}",
+  "@reasonIs": {
+    "placeholders": {
+      "reason": {
+        "type": "String"
+      }
+    }
+  },
+  "previousWeek": "الأسبوع السابق",
+  "nextWeek": "الأسبوع التالي",
+  "noClassesDay": "لا توجد محاضرات في هذا اليوم",
+  "noClassesWeek": "لا توجد محاضرات في هذا الأسبوع كله.",
+  "noGroupIn": "لم تُحدَّد مجموعتك في: {course}",
+  "@noGroupIn": {
+    "placeholders": {
+      "course": {
+        "type": "String"
+      }
+    }
+  },
+  "noGroupHelp": "الناقص: {types}. لن تظهر مواعيدها حتى تختار مجموعة.",
+  "@noGroupHelp": {
+    "placeholders": {
+      "types": {
+        "type": "String"
+      }
+    }
+  },
+  "chooseGroup": "اختر المجموعة",
+  "classNow": "الآن",
+  "startsIn": "تبدأ بعد {time}",
+  "@startsIn": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "endsIn": "تنتهي بعد {time}",
+  "@endsIn": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "noComingClasses": "لا توجد محاضرات خلال الأيام السبعة القادمة",
+  "notifications": "الإشعارات",
+  "unreadNotifications": "{count, plural, =1{إشعار واحد غير مقروء} =2{إشعاران غير مقروءين} few{{count} إشعارات غير مقروءة} many{{count} إشعارًا غير مقروء} other{{count} إشعار غير مقروء}}",
+  "@unreadNotifications": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "noNotifications": "لا توجد إشعارات",
+  "noNotificationsText": "ستصلك هنا أخبار المحاضرات والامتحانات.",
+  "notificationSettings": "إعدادات الإشعارات",
+  "switchesHelp": "اختر ما يصل إلى هاتفك. تبقى كل الإشعارات في القائمة.",
+  "switchCancelled": "إلغاء المحاضرات",
+  "switchPostponed": "تغيير المواعيد",
+  "switchRoom": "تغيير القاعات",
+  "switchExams": "الامتحانات",
+  "switchAnnouncements": "إعلانات الكلية",
+  "profile": "الملف الشخصي",
+  "codeIs": "الكود: {code}",
+  "@codeIs": {
+    "placeholders": {
+      "code": {
+        "type": "String"
+      }
+    }
+  },
+  "academicLevel": "المستوى الدراسي",
+  "department": "القسم",
+  "email": "البريد الإلكتروني",
+  "phone": "الهاتف",
+  "settings": "الإعدادات",
+  "language": "اللغة",
+  "appearance": "المظهر",
+  "likePhone": "مثل الهاتف",
+  "lightMode": "فاتح",
+  "darkMode": "داكن",
+  "privacy": "الخصوصية",
+  "privacyDataTitle": "بياناتك",
+  "privacyData": "يعرض التطبيق بياناتك الدراسية المسجّلة في الكلية، ولا يراها طالب غيرك.",
+  "privacyLocationTitle": "الموقع",
+  "privacyLocation": "يُقرأ موقعك مرة واحدة عند تسجيل الحضور فقط، ولا يتم تتبّعك.",
+  "privacyDeviceTitle": "معرّف الجهاز",
+  "privacyDevice": "يُرسل رقم عشوائي خاص بهذا التطبيق مع الحضور لمنع التسجيل بدلًا من زميل.",
+  "privacyCameraTitle": "الكاميرا",
+  "privacyCamera": "تُستخدم لقراءة رمز الحضور، ولا تُحفظ أي صورة.",
+  "privacySavedTitle": "البيانات المحفوظة",
+  "privacySaved": "تُحفظ نسخة من جدولك على الهاتف لتعمل بدون إنترنت، وتُمسح عند تسجيل الخروج.",
+  "about": "عن التطبيق",
+  "aboutText": "تطبيق الطلاب: الجدول والمقررات والحضور والامتحانات والدرجات في مكان واحد.",
+  "versionIs": "الإصدار {version}",
+  "@versionIs": {
+    "placeholders": {
+      "version": {
+        "type": "String"
+      }
+    }
+  },
+  "licenses": "تراخيص البرمجيات",
+  "myCourses": "مقرراتي",
+  "available": "المتاح للتسجيل",
+  "noMyCourses": "لم تسجّل أي مقرر بعد",
+  "noAvailableCourses": "لا توجد مقررات متاحة الآن",
+  "codeAndHours": "{hours, plural, =1{ساعة واحدة} =2{ساعتان} few{{hours} ساعات} many{{hours} ساعة} other{{hours} ساعة}} · {code}",
+  "@codeAndHours": {
+    "placeholders": {
+      "code": {
+        "type": "String"
+      },
+      "hours": {
+        "type": "int"
+      }
+    }
+  },
+  "register": "تسجيل",
+  "registered": "تم تسجيل المقرر",
+  "dropCourse": "حذف المقرر",
+  "dropQuestion": "هل تريد حذف \"{course}\" من مقرراتك؟",
+  "@dropQuestion": {
+    "placeholders": {
+      "course": {
+        "type": "String"
+      }
+    }
+  },
+  "courseDropped": "تم حذف المقرر",
+  "courseFull": "المقرر مكتمل",
+  "codeInvalidCredentials": "كود الطالب أو كلمة المرور غير صحيحة",
+  "codeInactive": "حسابك موقوف. راجع شؤون الطلاب.",
+  "codeTooManyAttempts": "محاولات كثيرة. انتظر قليلًا ثم حاول مرة أخرى.",
+  "codeWrongPassword": "كلمة المرور الحالية غير صحيحة",
+  "codeSamePassword": "اختر كلمة مرور مختلفة عن الحالية",
+  "codeClosedPeriod": "التسجيل مغلق الآن",
+  "codeWrongLevel": "هذا المقرر ليس لمستواك",
+  "codeMissingPrerequisite": "يجب أن تنجح في المتطلب السابق أولًا",
+  "codeFull": "لا توجد أماكن متاحة",
+  "codeTooManyHours": "تجاوزت الحد الأقصى للساعات",
+  "codeTimeConflict": "يتعارض مع موعد آخر في جدولك",
+  "codeAlreadyRegistered": "أنت مسجّل في هذا المقرر",
+  "codeGroupRequired": "اختر مجموعة صحيحة",
+  "codeNotRegistered": "أنت غير مسجّل في هذا المقرر",
+  "codeDropClosed": "انتهى موعد حذف المقررات",
+  "codeNotFull": "توجد أماكن متاحة، يمكنك التسجيل مباشرة",
+  "codeAlreadyWaiting": "أنت في قائمة الانتظار بالفعل",
+  "codeNotWaiting": "أنت لست في قائمة الانتظار",
+  "codeAppealClosed": "انتهى موعد التظلم",
+  "codeAlreadyAppealed": "لديك تظلم مفتوح لهذه الدرجة",
+  "codeInvalidText": "اكتب نصًا أوضح",
+  "codeInvalidDates": "التواريخ غير صحيحة",
+  "codeFileType": "نوع الملف غير مسموح",
+  "codeTooManyFiles": "عدد الملفات أكثر من المسموح",
+  "codeFileTooLarge": "حجم الملف كبير جدًا",
+  "codeFilesRequired": "يجب إرفاق ملف",
+  "codeTooManyRequests": "لديك طلبات كثيرة مفتوحة",
+  "codeNotFound": "غير موجود",
+  "switchAssignments": "التكليفات",
+  "whatToDo": "المطلوب منك الآن",
+  "noTasks": "لا يوجد شيء مطلوب منك الآن",
+  "nextExam": "الامتحان القادم",
+  "registration": "تسجيل المقررات",
+  "taskPassword": "غيّر كلمة المرور المؤقتة",
+  "taskRegistration": "أكمل تسجيل المقررات",
+  "taskGroup": "اختر مجموعتك",
+  "taskRejected": "تم رفض تسجيل مقرر",
+  "taskExam": "لديك امتحان قريب",
+  "taskAbsence": "انتبه إلى غيابك",
+  "taskAppeal": "تم الرد على تظلمك",
+  "taskRequestInfo": "مطلوب معلومات لطلبك",
+  "taskRequestAnswer": "تم الرد على طلبك",
+  "untilTime": "حتى {time}",
+  "@untilTime": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "inTime": "بعد {time}",
+  "@inTime": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "registrationOpensIn": "يبدأ التسجيل بعد {time}",
+  "@registrationOpensIn": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "registrationOpen": "التسجيل مفتوح",
+  "registrationClosed": "التسجيل مغلق",
+  "dropUntil": "يمكنك حذف المقررات حتى {time}",
+  "@dropUntil": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "howToRegister": "كيف أسجّل؟",
+  "addCourse": "إضافة مقرر",
+  "noMyCoursesText": "اختر مقرراتك من \"إضافة مقرر\".",
+  "hoursOf": "{total} من {max} ساعة",
+  "@hoursOf": {
+    "placeholders": {
+      "total": {
+        "type": "int"
+      },
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "hoursMin": "الحد الأدنى {min} ساعة",
+  "@hoursMin": {
+    "placeholders": {
+      "min": {
+        "type": "int"
+      }
+    }
+  },
+  "hoursPending": "{hours} ساعة في انتظار الموافقة",
+  "@hoursPending": {
+    "placeholders": {
+      "hours": {
+        "type": "int"
+      }
+    }
+  },
+  "advisorIs": "المرشد الأكاديمي: {name}",
+  "@advisorIs": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "statusRegistered": "مسجّل",
+  "statusPending": "في انتظار المرشد",
+  "statusRejected": "مرفوض",
+  "changeGroup": "تغيير المجموعة",
+  "waitingList": "قائمة الانتظار",
+  "waitingPosition": "ترتيبك في الانتظار: {position}",
+  "@waitingPosition": {
+    "placeholders": {
+      "position": {
+        "type": "int"
+      }
+    }
+  },
+  "seatIsFree": "يوجد مكان متاح الآن. سجّل قبل أن يُحجز.",
+  "joinWaiting": "انضم إلى قائمة الانتظار",
+  "leaveWaiting": "الخروج من الانتظار",
+  "onWaitingList": "أنت في قائمة الانتظار",
+  "joinedWaiting": "تمت إضافتك إلى قائمة الانتظار",
+  "isAvailable": "متاح",
+  "notAvailable": "غير متاح",
+  "passedBefore": "نجحت فيه من قبل",
+  "seeGroups": "عرض المجموعات",
+  "freeSeats": "{count, plural, =0{لا توجد أماكن} =1{مكان واحد متاح} =2{مكانان متاحان} few{{count} أماكن متاحة} many{{count} مكانًا متاحًا} other{{count} مكان متاح}}",
+  "@freeSeats": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "groupFull": "مكتملة",
+  "conflictsWith": "يتعارض مع: {course}",
+  "@conflictsWith": {
+    "placeholders": {
+      "course": {
+        "type": "String"
+      }
+    }
+  },
+  "chooseType": "اختر: {type}",
+  "@chooseType": {
+    "placeholders": {
+      "type": {
+        "type": "String"
+      }
+    }
+  },
+  "noGroupsNeeded": "هذا المقرر لا يحتاج إلى اختيار مجموعة.",
+  "confirmRegister": "تأكيد التسجيل",
+  "saveGroups": "حفظ المجموعة",
+  "groupsSaved": "تم حفظ المجموعة",
+  "waitingForAdvisor": "تم إرسال الطلب، وهو في انتظار موافقة المرشد",
+  "exams": "الامتحانات",
+  "upcoming": "القادمة",
+  "past": "السابقة",
+  "examQuiz": "اختبار قصير",
+  "examMidterm": "منتصف الفصل",
+  "examPractical": "عملي",
+  "examFinal": "نهائي",
+  "examNow": "الآن",
+  "room": "القاعة",
+  "seat": "رقم الجلوس",
+  "seatNumber": "مقعد {number}",
+  "@seatNumber": {
+    "placeholders": {
+      "number": {
+        "type": "String"
+      }
+    }
+  },
+  "seatNotAssigned": "لم تُحدَّد القاعة ورقم الجلوس بعد",
+  "entryDenied": "لا يُسمح لك بدخول الامتحان النهائي. راجع شؤون الطلاب.",
+  "noExams": "لا توجد امتحانات قادمة",
+  "noExamsText": "ستظهر هنا فور نشر جدول الامتحانات.",
+  "noPastExams": "لا توجد امتحانات سابقة",
+  "examReminderTitle": "امتحان: {course}",
+  "@examReminderTitle": {
+    "placeholders": {
+      "course": {
+        "type": "String"
+      }
+    }
+  },
+  "grades": "الدرجات",
+  "cumulativeGpa": "المعدل التراكمي",
+  "earnedHours": "{hours, plural, =0{لا توجد ساعات مكتسبة بعد} =1{ساعة مكتسبة واحدة} =2{ساعتان مكتسبتان} few{{hours} ساعات مكتسبة} many{{hours} ساعة مكتسبة} other{{hours} ساعة مكتسبة}}",
+  "@earnedHours": {
+    "placeholders": {
+      "hours": {
+        "type": "int"
+      }
+    }
+  },
+  "notAnnounced": "لم تُعلن بعد",
+  "termGpa": "معدل الفصل: {gpa}",
+  "@termGpa": {
+    "placeholders": {
+      "gpa": {
+        "type": "String"
+      }
+    }
+  },
+  "termGpaLater": "لم يُعلن معدل الفصل بعد",
+  "noGrades": "لا توجد درجات بعد",
+  "noComponents": "لا توجد تفاصيل لهذا المقرر",
+  "passed": "ناجح",
+  "markOf": "{mark} من {full}",
+  "@markOf": {
+    "placeholders": {
+      "mark": {
+        "type": "String"
+      },
+      "full": {
+        "type": "String"
+      }
+    }
+  },
+  "notInGpa": "لا يدخل في المعدل التراكمي",
+  "gpaCalculator": "حاسبة المعدل",
+  "estimatedGpa": "المعدل التراكمي المتوقع (تقديري)",
+  "gpaNow": "المعدل الحالي: {gpa}",
+  "@gpaNow": {
+    "placeholders": {
+      "gpa": {
+        "type": "String"
+      }
+    }
+  },
+  "estimateNote": "هذه نتيجة تقديرية وليست رسمية. اختر الدرجة التي تتوقعها لكل مقرر.",
+  "nothingToCalculate": "لا يوجد ما يمكن حسابه الآن",
+  "nothingToCalculateText": "تظهر هنا مقررات هذا الفصل قبل إعلان نتائجها.",
+  "appeal": "تقديم تظلم",
+  "myAppeals": "التظلمات",
+  "appealText": "سبب التظلم",
+  "appealTextRequired": "اكتب سبب التظلم",
+  "sendAppeal": "إرسال التظلم",
+  "appealSent": "تم إرسال التظلم",
+  "noAppeals": "لا توجد تظلمات",
+  "noAppealsText": "يمكنك تقديم تظلم من صفحة الدرجات بعد إعلان النتيجة.",
+  "appealOpen": "قيد المراجعة",
+  "appealAnswered": "تم الرد",
+  "appealClosed": "مغلق",
+  "professorAnswer": "رد أستاذ المقرر",
+  "closingNote": "ملاحظة الإدارة",
+  "absencesLeft": "الغياب المتبقي لك",
+  "absencesLeftCount": "المتبقي لك: {count}",
+  "@absencesLeftCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "absentOf": "غياب {absent} من {max}",
+  "@absentOf": {
+    "placeholders": {
+      "absent": {
+        "type": "int"
+      },
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "attendanceRate": "نسبة الحضور",
+  "firstWarning": "إنذار أول",
+  "secondWarning": "إنذار ثانٍ",
+  "limitReached": "وصلت إلى الحد",
+  "requests": "طلباتي",
+  "newRequest": "طلب جديد",
+  "noRequests": "لا توجد طلبات",
+  "noRequestsText": "اطلب شهادة قيد أو قدّم عذرًا وتابع الرد هنا.",
+  "noRequestTypes": "لا توجد أنواع طلبات متاحة الآن",
+  "chooseRequestType": "ماذا تحتاج؟",
+  "requestText": "تفاصيل الطلب",
+  "requestTextRequired": "اكتب التفاصيل",
+  "chooseDates": "اختر التواريخ",
+  "datesRequired": "اختر التواريخ أولًا",
+  "filesRequired": "{count, plural, =1{يجب إرفاق ملف واحد على الأقل} =2{يجب إرفاق ملفين على الأقل} few{يجب إرفاق {count} ملفات على الأقل} many{يجب إرفاق {count} ملفًا على الأقل} other{يجب إرفاق {count} ملف على الأقل}}",
+  "@filesRequired": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "attachmentsAre": "المرفقات المطلوبة: {files}",
+  "@attachmentsAre": {
+    "placeholders": {
+      "files": {
+        "type": "String"
+      }
+    }
+  },
+  "addFile": "إرفاق ملف",
+  "removeFile": "حذف الملف",
+  "fileRules": "PDF أو صورة، حتى {count} ملفات، وحجم الملفات معًا حتى {max} ميجابايت",
+  "@fileRules": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "fileTooLarge": "حجم الملف أكبر من {max} ميجابايت",
+  "@fileTooLarge": {
+    "placeholders": {
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "tooManyFiles": "الحد الأقصى {count} ملفات",
+  "@tooManyFiles": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "fileNotRead": "تعذّرت قراءة الملف",
+  "fileKb": "{count} ك.ب",
+  "@fileKb": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "noAppForFile": "لا يوجد تطبيق على هاتفك لفتح هذا الملف",
+  "sendRequest": "إرسال الطلب",
+  "requestSent": "تم إرسال الطلب",
+  "requestDetails": "تفاصيل الطلب",
+  "yourRequest": "طلبك",
+  "requestHistory": "سير الطلب",
+  "updatedAt": "آخر تحديث: {time}",
+  "@updatedAt": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "requestReceived": "تم الاستلام",
+  "requestInReview": "قيد المراجعة",
+  "requestNeedsInfo": "مطلوب معلومات",
+  "requestReady": "جاهز",
+  "requestRejected": "مرفوض",
+  "byYou": "أنت",
+  "byStaff": "شؤون الطلاب",
+  "yourReply": "ردك",
+  "sendReply": "إرسال الرد",
+  "replySent": "تم إرسال الرد",
+  "help": "المساعدة",
+  "helpQuestions": "أسئلة شائعة",
+  "helpOffices": "المكاتب",
+  "helpHours": "مواعيد العمل",
+  "helpContacts": "لمن أتوجّه؟",
+  "noHelp": "لا توجد معلومات بعد",
+  "reminders": "التذكيرات",
+  "classReminder": "تذكير قبل المحاضرة",
+  "classReminderHelp": "يذكّرك الهاتف قبل كل محاضرة، ويعمل بدون إنترنت.",
+  "reminderOff": "بدون",
+  "notificationsBlocked": "الإشعارات مغلقة لهذا التطبيق. فعّلها من إعدادات الهاتف.",
+  "reminderMayBeLate": "قد يتأخر التذكير بضع دقائق.",
+  "allowExact": "السماح بالتذكير في الموعد بالضبط",
+  "errorSlowPhone": "يستغرق الهاتف وقتًا أطول من المعتاد. سيُفتح التطبيق فور الانتهاء.",
+  "filesTooLarge": "حجم الملفات معًا أكبر من {max} ميجابايت",
+  "@filesTooLarge": {
+    "placeholders": {
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "codeFilesTooLarge": "الملفات معًا أكبر من المسموح.",
+  "appName": "كلية الذكاء الاصطناعي",
+  "loginSubtitle": "استخدم حسابك الجامعي للدخول",
+  "goodMorning": "صباح الخير،",
+  "goodAfternoon": "مساء الخير،",
+  "goodEvening": "مساء الخير،",
+  "quickActions": "إجراءات سريعة",
+  "todayClasses": "محاضرات اليوم",
+  "noClassesToday": "لا توجد محاضرات اليوم.",
+  "seeAll": "عرض الكل",
+  "attendanceGood": "أداؤك ممتاز هذا الفصل",
+  "attendanceWatch": "انتبه إلى نسبة حضورك",
+  "attendanceDanger": "غيابك وصل إلى الحد أو اقترب منه",
+  "nextClass": "المحاضرة التالية",
+  "urgent": "عاجل",
+  "classFinished": "انتهت",
+  "seeSchedule": "عرض الجدول",
+  "studyInfo": "الدراسة",
+  "contactInfo": "بيانات التواصل",
+  "account": "الحساب",
+  "failed": "لم تنجح",
+  "seatsTaken": "{taken} من {all} مكانًا محجوزة",
+  "@seatsTaken": {
+    "placeholders": {
+      "taken": {
+        "type": "int"
+      },
+      "all": {
+        "type": "int"
+      }
+    }
+  }
+}

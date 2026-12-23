@@ -1,5 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <color name="launch_background_navy">#0D1B4B</color>
-	<color name="ic_launcher_background">#0D1B4B</color>
+    <!-- The same as AppColors.splash in app_theme.dart. No dark version, so the
+         native splash and the app always continue with the same blue. -->
+    <color name="splash_background">#154588</color>
+    <color name="splash_top">#0E3A73</color>
+    <color name="splash_bottom">#1B4F9C</color>
+    <color name="icon_background">#FFFFFF</color>
+    <!-- The same as AppColors.lightBackground. -->
+    <color name="app_background">#F6F8FC</color>
 </resources>

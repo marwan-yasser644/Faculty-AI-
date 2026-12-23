@@ -1,0 +1,24 @@
+{
+ "tasks": [
+  {
+   "deadline": "2026-12-30T10:51:00+02:00",
+   "entity_id": null,
+   "id": "registration_open",
+   "message": "سجلت 7 ساعة، والحد الأدنى 12.",
+   "priority": "high",
+   "screen": "registration",
+   "title": "أكمل تسجيل المواد",
+   "type": "registration_open"
+  },
+  {
+   "deadline": "2026-12-28T08:51:00+02:00",
+   "entity_id": "1",
+   "id": "exam_soon-1",
+   "message": "امتحان منتصف الفصل يوم 2026-12-28 الساعة 08:51.",
+   "priority": "medium",
+   "screen": "exams",
+   "title": "امتحان قريب: مقدمة في الذكاء الاصطناعي",
+   "type": "exam_soon"
+  }
+ ]
+}

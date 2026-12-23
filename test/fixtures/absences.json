@@ -1,0 +1,52 @@
+{
+ "courses": [
+  {
+   "absent_count": 0,
+   "course_code": "AI101",
+   "course_id": "1",
+   "course_name": "Introduction to AI",
+   "course_name_ar": "مقدمة في الذكاء الاصطناعي",
+   "exam_denied": false,
+   "excused_count": 0,
+   "first_warning_at": 2,
+   "held_count": 4,
+   "level": "none",
+   "limit": 4,
+   "remaining": 4,
+   "second_warning_at": 3,
+   "type": "lecture"
+  },
+  {
+   "absent_count": 0,
+   "course_code": "AI101",
+   "course_id": "1",
+   "course_name": "Introduction to AI",
+   "course_name_ar": "مقدمة في الذكاء الاصطناعي",
+   "exam_denied": false,
+   "excused_count": 0,
+   "first_warning_at": 2,
+   "held_count": 0,
+   "level": "none",
+   "limit": 4,
+   "remaining": 4,
+   "second_warning_at": 3,
+   "type": "section"
+  },
+  {
+   "absent_count": 0,
+   "course_code": "CS101",
+   "course_id": "2",
+   "course_name": "Programming 1",
+   "course_name_ar": "برمجة 1",
+   "exam_denied": false,
+   "excused_count": 0,
+   "first_warning_at": 2,
+   "held_count": 0,
+   "level": "none",
+   "limit": 4,
+   "remaining": 4,
+   "second_warning_at": 3,
+   "type": "lecture"
+  }
+ ]
+}

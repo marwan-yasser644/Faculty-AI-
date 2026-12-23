@@ -1,0 +1,74 @@
+{
+ "courses_without_group": [
+  {
+   "course_code": "AI101",
+   "course_id": "1",
+   "course_name": "Introduction to AI",
+   "course_name_ar": "مقدمة في الذكاء الاصطناعي",
+   "missing_types": [
+    "section"
+   ]
+  }
+ ],
+ "days": [
+  {
+   "date": "2026-12-19",
+   "day_of_week": "Saturday",
+   "lectures": []
+  },
+  {
+   "date": "2026-12-20",
+   "day_of_week": "Sunday",
+   "lectures": [
+    {
+     "course_code": "AI101",
+     "course_id": "1",
+     "course_name": "Introduction to AI",
+     "course_name_ar": "مقدمة في الذكاء الاصطناعي",
+     "end_time": "2026-12-20T12:00:00+02:00",
+     "group_id": "1",
+     "group_name": "Lecture A",
+     "id": "1-2026-12-20",
+     "new_start_time": null,
+     "original_end_time": null,
+     "original_room": null,
+     "original_start_time": null,
+     "professor_name": "Dr. Salma Adel",
+     "reason": null,
+     "room": "AI - Hall 1",
+     "start_time": "2026-12-20T10:00:00+02:00",
+     "status": "scheduled",
+     "type": "lecture"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-21",
+   "day_of_week": "Monday",
+   "lectures": []
+  },
+  {
+   "date": "2026-12-22",
+   "day_of_week": "Tuesday",
+   "lectures": []
+  },
+  {
+   "date": "2026-12-23",
+   "day_of_week": "Wednesday",
+   "lectures": []
+  },
+  {
+   "date": "2026-12-24",
+   "day_of_week": "Thursday",
+   "lectures": []
+  },
+  {
+   "date": "2026-12-25",
+   "day_of_week": "Friday",
+   "lectures": []
+  }
+ ],
+ "term_name": "This term (sample)",
+ "week_end": "2026-12-25",
+ "week_start": "2026-12-19"
+}

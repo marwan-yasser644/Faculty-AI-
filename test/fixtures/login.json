@@ -1,0 +1,16 @@
+{
+ "access_token": "access-1",
+ "refresh_token": "refresh-1",
+ "student": {
+  "academic_year": "Level 1",
+  "department": null,
+  "email": "student1@example.com",
+  "full_name_ar": "Ahmed Ali",
+  "full_name_en": "Ahmed Ali",
+  "id": "1",
+  "must_change_password": false,
+  "phone": null,
+  "photo_url": null,
+  "student_id": "2024001"
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "records": [
+  {
+   "course_name": "Introduction to AI",
+   "date": "2026-12-16T08:51:00+02:00",
+   "id": "1",
+   "is_excused": false,
+   "status": "present"
+  },
+  {
+   "course_name": "Introduction to AI",
+   "date": "2026-12-09T08:51:00+02:00",
+   "id": "2",
+   "is_excused": false,
+   "status": "present"
+  },
+  {
+   "course_name": "Introduction to AI",
+   "date": "2026-12-02T08:51:00+02:00",
+   "id": "3",
+   "is_excused": false,
+   "status": "present"
+  },
+  {
+   "course_name": "Introduction to AI",
+   "date": "2026-11-25T08:51:00+02:00",
+   "id": "4",
+   "is_excused": false,
+   "status": "present"
+  }
+ ]
+}

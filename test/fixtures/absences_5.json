@@ -1,0 +1,20 @@
+{
+ "courses": [
+  {
+   "absent_count": 2,
+   "course_code": "AI101",
+   "course_id": "1",
+   "course_name": "Introduction to AI",
+   "course_name_ar": "مقدمة في الذكاء الاصطناعي",
+   "exam_denied": false,
+   "excused_count": 0,
+   "first_warning_at": 2,
+   "held_count": 4,
+   "level": "first_warning",
+   "limit": 4,
+   "remaining": 2,
+   "second_warning_at": 3,
+   "type": "lecture"
+  }
+ ]
+}

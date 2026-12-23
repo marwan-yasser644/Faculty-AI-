@@ -90,12 +90,12 @@ BEGIN
         BLOCK "040904e4"
         BEGIN
             VALUE "CompanyName", "com.example" "\0"
-            VALUE "FileDescription", "ksu_smart_attendance" "\0"
+            VALUE "FileDescription", "ai_faculty_app" "\0"
             VALUE "FileVersion", VERSION_AS_STRING "\0"
-            VALUE "InternalName", "ksu_smart_attendance" "\0"
+            VALUE "InternalName", "ai_faculty_app" "\0"
             VALUE "LegalCopyright", "Copyright (C) 2026 com.example. All rights reserved." "\0"
-            VALUE "OriginalFilename", "ksu_smart_attendance.exe" "\0"
-            VALUE "ProductName", "ksu_smart_attendance" "\0"
+            VALUE "OriginalFilename", "ai_faculty_app.exe" "\0"
+            VALUE "ProductName", "ai_faculty_app" "\0"
             VALUE "ProductVersion", VERSION_AS_STRING "\0"
         END
     END

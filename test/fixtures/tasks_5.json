@@ -1,0 +1,44 @@
+{
+ "tasks": [
+  {
+   "deadline": "2026-12-30T10:51:00+02:00",
+   "entity_id": null,
+   "id": "registration_open",
+   "message": "سجلت 3 ساعة، والحد الأدنى 12.",
+   "priority": "high",
+   "screen": "registration",
+   "title": "أكمل تسجيل المواد",
+   "type": "registration_open"
+  },
+  {
+   "deadline": "2026-12-30T10:51:00+02:00",
+   "entity_id": "1",
+   "id": "choose_group-1",
+   "message": "لم تختر مجموعة سكشن بعد.",
+   "priority": "high",
+   "screen": "registration",
+   "title": "اختر مجموعة: مقدمة في الذكاء الاصطناعي",
+   "type": "choose_group"
+  },
+  {
+   "deadline": "2026-12-28T08:51:00+02:00",
+   "entity_id": "1",
+   "id": "exam_soon-1",
+   "message": "امتحان منتصف الفصل يوم 2026-12-28 الساعة 08:51.",
+   "priority": "medium",
+   "screen": "exams",
+   "title": "امتحان قريب: مقدمة في الذكاء الاصطناعي",
+   "type": "exam_soon"
+  },
+  {
+   "deadline": null,
+   "entity_id": "1",
+   "id": "attendance_limit-1",
+   "message": "غيابك في المحاضرات: 2. المتبقي قبل الحد: 2.",
+   "priority": "medium",
+   "screen": "attendance",
+   "title": "انتبه للغياب: مقدمة في الذكاء الاصطناعي",
+   "type": "attendance_limit"
+  }
+ ]
+}

@@ -1,0 +1,8 @@
+{
+ "announcement": true,
+ "assignment_reminder": true,
+ "exam_reminder": true,
+ "lecture_cancelled": true,
+ "lecture_postponed": true,
+ "room_changed": true
+}

@@ -43,3 +43,20 @@ app.*.map.json
 /android/app/debug
 /android/app/profile
 /android/app/release
+
+# Made from the ARB files by Flutter
+/lib/l10n/gen/
+/android/.kotlin/
+
+# Secrets and files of one computer
+.env
+local.properties
+key.properties
+*.jks
+*.keystore
+google-services.json
+GoogleService-Info.plist
+firebase_options.dart
+firebase.json
+.firebaserc
+*firebase-adminsdk*.json

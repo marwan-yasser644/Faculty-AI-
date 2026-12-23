@@ -5,24 +5,31 @@ plugins {
 }
 
 android {
-    namespace = "com.example.ksu_smart_attendance"
+    namespace = "com.example.ai_faculty_app"
     compileSdk = flutter.compileSdkVersion
     ndkVersion = flutter.ndkVersion
 
     compileOptions {
         sourceCompatibility = JavaVersion.VERSION_17
         targetCompatibility = JavaVersion.VERSION_17
+        // Needed by flutter_local_notifications.
+        isCoreLibraryDesugaringEnabled = true
     }
 
     defaultConfig {
         // TODO: Specify your own unique Application ID (https://developer.android.com/studio/build/application-id.html).
-        applicationId = "com.example.ksu_smart_attendance"
+        applicationId = "com.example.ai_faculty_app"
         // You can update the following values to match your application needs.
         // For more information, see: https://flutter.dev/to/review-gradle-config.
         minSdk = flutter.minSdkVersion
         targetSdk = flutter.targetSdkVersion
         versionCode = flutter.versionCode
         versionName = flutter.versionName
+
+        // Attendance links that open the app directly. See mobile/README.md.
+        val linksHost = (project.findProperty("appLinksHost") as String?).orEmpty()
+        manifestPlaceholders["appLinksEnabled"] = linksHost.isNotEmpty().toString()
+        manifestPlaceholders["appLinksHost"] = linksHost.ifEmpty { "app-links.invalid" }
     }
 
     buildTypes {
@@ -42,4 +49,8 @@ kotlin {
 
 flutter {
     source = "../.."
+}
+
+dependencies {
+    coreLibraryDesugaring("com.android.tools:desugar_jdk_libs:2.1.4")
 }

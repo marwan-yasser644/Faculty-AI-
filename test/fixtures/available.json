@@ -1,0 +1,65 @@
+{
+ "courses": [
+  {
+   "capacity": 30,
+   "code": "AI100",
+   "credit_hours": 3,
+   "description": "Computer Basics",
+   "group_types": [],
+   "id": "4",
+   "is_available": true,
+   "level": "Level 1",
+   "name_ar": "أساسيات الحاسب",
+   "name_en": "Computer Basics",
+   "prerequisites": [],
+   "previously_passed": true,
+   "professor_name": "Dr. Salma Adel",
+   "reasons": [],
+   "registered_count": 0,
+   "semester": ""
+  },
+  {
+   "capacity": 30,
+   "code": "AI201",
+   "credit_hours": 3,
+   "description": "Machine Learning",
+   "group_types": [],
+   "id": "5",
+   "is_available": true,
+   "level": "Level 1",
+   "name_ar": "تعلم الآلة",
+   "name_en": "Machine Learning",
+   "prerequisites": [
+    {
+     "code": "AI100",
+     "course_id": "4",
+     "is_passed": true,
+     "name_ar": "أساسيات الحاسب"
+    }
+   ],
+   "previously_passed": false,
+   "professor_name": "Dr. Salma Adel",
+   "reasons": [],
+   "registered_count": 0,
+   "semester": ""
+  },
+  {
+   "capacity": 0,
+   "code": "MA101",
+   "credit_hours": 3,
+   "description": "Vectors and matrices.",
+   "group_types": [],
+   "id": "3",
+   "is_available": true,
+   "level": "Level 1",
+   "name_ar": "الجبر الخطي",
+   "name_en": "Linear Algebra",
+   "prerequisites": [],
+   "previously_passed": false,
+   "professor_name": "Dr. Salma Adel",
+   "reasons": [],
+   "registered_count": 0,
+   "semester": "Fall 2026"
+  }
+ ]
+}

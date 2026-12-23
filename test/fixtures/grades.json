@@ -1,0 +1,188 @@
+{
+ "cumulative_gpa": 4.0,
+ "earned_hours": 3,
+ "gpa_hours": 3,
+ "repeat_rule": "best",
+ "scale": [
+  {
+   "is_pass": true,
+   "letter": "A+",
+   "min_percent": 95.0,
+   "points": 4.0
+  },
+  {
+   "is_pass": true,
+   "letter": "A",
+   "min_percent": 90.0,
+   "points": 4.0
+  },
+  {
+   "is_pass": true,
+   "letter": "A-",
+   "min_percent": 85.0,
+   "points": 3.7
+  },
+  {
+   "is_pass": true,
+   "letter": "B+",
+   "min_percent": 80.0,
+   "points": 3.3
+  },
+  {
+   "is_pass": true,
+   "letter": "B",
+   "min_percent": 75.0,
+   "points": 3.0
+  },
+  {
+   "is_pass": true,
+   "letter": "B-",
+   "min_percent": 70.0,
+   "points": 2.7
+  },
+  {
+   "is_pass": true,
+   "letter": "C+",
+   "min_percent": 65.0,
+   "points": 2.3
+  },
+  {
+   "is_pass": true,
+   "letter": "C",
+   "min_percent": 60.0,
+   "points": 2.0
+  },
+  {
+   "is_pass": true,
+   "letter": "D",
+   "min_percent": 50.0,
+   "points": 1.0
+  },
+  {
+   "is_pass": false,
+   "letter": "F",
+   "min_percent": 0.0,
+   "points": 0.0
+  }
+ ],
+ "terms": [
+  {
+   "courses": [
+    {
+     "appeal": null,
+     "appeal_until": null,
+     "can_appeal": false,
+     "components": [
+      {
+       "kind": "coursework",
+       "mark": null,
+       "max_mark": 20.0,
+       "name": "أعمال السنة",
+       "status": "not_announced"
+      },
+      {
+       "kind": "midterm",
+       "mark": null,
+       "max_mark": 20.0,
+       "name": "منتصف الفصل",
+       "status": "not_announced"
+      },
+      {
+       "kind": "final",
+       "mark": null,
+       "max_mark": 60.0,
+       "name": "النهائي",
+       "status": "not_announced"
+      }
+     ],
+     "counts_in_gpa": false,
+     "course_code": "AI101",
+     "course_id": "1",
+     "course_name": "Introduction to AI",
+     "course_name_ar": "مقدمة في الذكاء الاصطناعي",
+     "credit_hours": 3,
+     "is_passed": null,
+     "is_published": false,
+     "letter": null,
+     "percent": null,
+     "points": null,
+     "result_id": null
+    },
+    {
+     "appeal": null,
+     "appeal_until": null,
+     "can_appeal": false,
+     "components": [],
+     "counts_in_gpa": false,
+     "course_code": "CS101",
+     "course_id": "2",
+     "course_name": "Programming 1",
+     "course_name_ar": "برمجة 1",
+     "credit_hours": 4,
+     "is_passed": null,
+     "is_published": false,
+     "letter": null,
+     "percent": null,
+     "points": null,
+     "result_id": null
+    }
+   ],
+   "credit_hours": 7,
+   "gpa": null,
+   "is_current": true,
+   "not_announced_count": 2,
+   "term_id": "2",
+   "term_name": "This term (sample)"
+  },
+  {
+   "courses": [
+    {
+     "appeal": null,
+     "appeal_until": "2027-01-06T08:51:02+02:00",
+     "can_appeal": true,
+     "components": [
+      {
+       "kind": "coursework",
+       "mark": 18.0,
+       "max_mark": 20.0,
+       "name": "أعمال السنة",
+       "status": "published"
+      },
+      {
+       "kind": "midterm",
+       "mark": 17.0,
+       "max_mark": 20.0,
+       "name": "منتصف الفصل",
+       "status": "published"
+      },
+      {
+       "kind": "final",
+       "mark": 55.0,
+       "max_mark": 60.0,
+       "name": "النهائي",
+       "status": "published"
+      }
+     ],
+     "counts_in_gpa": true,
+     "course_code": "AI100",
+     "course_id": "4",
+     "course_name": "Computer Basics",
+     "course_name_ar": "أساسيات الحاسب",
+     "credit_hours": 3,
+     "is_passed": true,
+     "is_published": true,
+     "letter": "A",
+     "percent": 90.0,
+     "points": 4.0,
+     "result_id": "1"
+    }
+   ],
+   "credit_hours": 3,
+   "gpa": 4.0,
+   "is_current": false,
+   "not_announced_count": 0,
+   "term_id": "1",
+   "term_name": "Last term (sample)"
+  }
+ ]
+}
