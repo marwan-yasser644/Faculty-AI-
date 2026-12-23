@@ -42,9 +42,11 @@ class Fmt {
         _ => day(at),
       };
 
-  /// The time left in the largest useful unit.
-  String left(Duration left) {
-    if (left.inDays >= 1) return l10n.inDays(left.inDays);
+  /// The time left in the largest useful unit. Days are calendar days, so an
+  /// exam on the 28th is 5 days away on the 23rd at any hour.
+  String until(DateTime at, DateTime now) {
+    final left = at.difference(now);
+    if (left.inDays >= 1) return l10n.inDays(daysBetween(now, at));
     if (left.inHours >= 1) return l10n.inHoursMinutes(left.inHours, left.inMinutes % 60);
     return l10n.inMinutes(left.inMinutes < 1 ? 1 : left.inMinutes);
   }

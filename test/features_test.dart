@@ -360,7 +360,7 @@ void main() {
       await goTo(tester, Routes.exams);
       expect(find.text('AI - Hall 1'), findsOneWidget);
       expect(find.text('1'), findsWidgets);
-      expect(find.textContaining('بعد 4 أيام'), findsOneWidget);
+      expect(find.textContaining('بعد 5 أيام'), findsOneWidget);
       expect(find.textContaining('بيانات محفوظة'), findsOneWidget);
     });
 

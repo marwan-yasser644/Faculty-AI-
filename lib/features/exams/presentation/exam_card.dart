@@ -66,7 +66,7 @@ class ExamCard extends StatelessWidget {
                 StatusChip(l10n.examNow, tone: Tone.danger, icon: Icons.timer_outlined)
               else if (!isPast)
                 StatusChip(
-                  l10n.inTime(fmt.left(exam.start.difference(now))),
+                  l10n.inTime(fmt.until(exam.start, now)),
                   tone: Tone.warning,
                   icon: Icons.hourglass_top_rounded,
                 ),

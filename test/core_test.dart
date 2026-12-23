@@ -1,12 +1,14 @@
 import 'package:ai_faculty_app/core/config/app_config.dart';
 import 'package:ai_faculty_app/core/error/failure.dart';
 import 'package:ai_faculty_app/core/links/attendance_link.dart';
+import 'package:ai_faculty_app/core/utils/format.dart';
 import 'package:ai_faculty_app/core/utils/json.dart';
 import 'package:ai_faculty_app/features/attendance/domain/attendance.dart';
 import 'package:ai_faculty_app/features/auth/domain/student.dart';
 import 'package:ai_faculty_app/features/courses/domain/course.dart';
 import 'package:ai_faculty_app/features/notifications/domain/notification.dart';
 import 'package:ai_faculty_app/features/schedule/domain/schedule.dart';
+import 'package:flutter/widgets.dart' show Locale;
 import 'package:flutter_test/flutter_test.dart';
 
 import 'support.dart';
@@ -14,6 +16,15 @@ import 'support.dart';
 const uuid = '0f8b2c1e-1111-4222-8333-abcdefabcdef';
 
 void main() {
+  test('time left counts calendar days, and hours on the last day', () {
+    final fmt = Fmt(lookupAppLocalizations(const Locale('en')));
+    final exam = DateTime(2026, 12, 28, 13);
+    expect(fmt.until(exam, DateTime(2026, 12, 23, 15)), '5 days');
+    expect(fmt.until(exam, DateTime(2026, 12, 23, 9)), '5 days');
+    expect(fmt.until(exam, DateTime(2026, 12, 27, 9)), '1 day');
+    expect(fmt.until(exam, DateTime(2026, 12, 27, 15)), '22 h 0 min');
+  });
+
   group('server address', () {
     test('debug uses the emulator address, release needs a real one', () {
       expect(AppConfig.resolveBaseUrl('', isRelease: false), 'http://10.0.2.2:5000');

@@ -24,7 +24,7 @@ class RegistrationBanner extends StatelessWidget {
         PeriodState.notOpen when opens != null && opens.isAfter(now) => (
           Icons.hourglass_top_rounded,
           Tone.warning,
-          l10n.registrationOpensIn(fmt.left(opens.difference(now))),
+          l10n.registrationOpensIn(fmt.until(opens, now)),
           fmt.dateTime(opens),
         ),
         PeriodState.open when closes != null => (

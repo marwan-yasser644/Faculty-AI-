@@ -62,8 +62,8 @@ class NextClassCard extends StatelessWidget {
               ),
               StatusChip(
                 isNow
-                    ? l10n.endsIn(fmt.left(item.end.difference(now)))
-                    : l10n.startsIn(fmt.left(item.start.difference(now))),
+                    ? l10n.endsIn(fmt.until(item.end, now))
+                    : l10n.startsIn(fmt.until(item.start, now)),
                 tone: isNow ? Tone.success : Tone.info,
                 icon: Icons.schedule_rounded,
               ),
